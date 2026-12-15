@@ -7,7 +7,7 @@ mvn jauri:dev       # frontend server and app, restart on changes
 mvn jauri:bundle    # installers and archives for this system
 ```
 
-**Status:** skeleton. The goals exist and tell you that they are not implemented yet.
+**Status:** skeleton. The goals exist and tell you that they are not implemented yet. See [ROADMAP.md](ROADMAP.md).
 
 ## Usage
 
